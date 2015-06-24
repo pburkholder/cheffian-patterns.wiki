@@ -1,9 +1,6 @@
-## Implementation patterns, antipatterns and best practices
 
-
-## implementation_pat-knifeless-workflow:
+## Pattern: Use a CI/CD workflow so developers don't interact directly with Chef
+Server or Supermarket
 
 Maturity Level: Intermediate
 
-Pattern: Use a CI/CD workflow so developers don't interact directly with Chef
-Server or Supermarket
