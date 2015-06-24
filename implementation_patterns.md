@@ -1,6 +1,5 @@
 
-## Pattern: Use a CI/CD workflow so developers don't interact directly with Chef
-Server or Supermarket
+## Pattern: Use a cookbook CI/CD workflow so developers don't interact directly with ChefServer or Supermarket
 
 Maturity Level: Intermediate
 
